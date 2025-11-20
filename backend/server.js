@@ -7,6 +7,7 @@ import rateLimiter from "./src/middleware/rateLimiter.js";
 
 import transactionsRoute from "./src/routes/transactionsRoute.js";
 import job from "./src/config/cron.js";
+import cookieParser from "cookie-parser";
 
 const app = express();
 
@@ -15,6 +16,7 @@ if (process.env.NODE_ENV === "production") job.start();
 // middleware
 app.use(rateLimiter);
 app.use(express.json());
+app.use(cookieParser);
 
 // our custom simple middleware
 // app.use((req, res, next) => {

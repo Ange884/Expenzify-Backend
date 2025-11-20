@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "src/server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
   "keywords": [],
   "type": "module",
@@ -15,6 +15,7 @@
     "@neondatabase/serverless": "^1.0.0",
     "@upstash/ratelimit": "^2.0.5",
     "@upstash/redis": "^1.34.9",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "cron": "^4.3.0",
     "dotenv": "^16.6.1",

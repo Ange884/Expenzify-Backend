@@ -33,7 +33,7 @@ export async function createTransaction(req, res) {
     res.status(201).json(transaction[0]);
   } catch (error) {
     console.log("Error creating the transaction", error);
-    res.status(500).json({ message: "Internal server error" });
+    res.status(500).json({ message: "Internal server error", error: error });
   }
 }
 
