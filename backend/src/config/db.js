@@ -2,6 +2,13 @@ import { neon } from "@neondatabase/serverless";
 
 import "dotenv/config";
 
+// Check if DATABASE_URL is provided
+if (!process.env.DATABASE_URL) {
+  throw new Error(
+    "DATABASE_URL environment variable is not set. Please create a .env file in the backend directory with DATABASE_URL=<your_neon_postgres_connection_url>"
+  );
+}
+
 // Creates a SQL connection using our DB URL
 export const sql = neon(process.env.DATABASE_URL);
 
